@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SolutionEntity xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Key>b2c540e5-9b38-484f-a2b8-1eccd7272204</Key>
+  <Author />
+  <LastUpdatedTime>2025-09-19T07:28:24.9275576Z</LastUpdatedTime>
+  <LastCompiledTime>2025-09-29T04:05:22.6084908Z</LastCompiledTime>
+  <VueProjectPath>C:/Users/User/Documents/FStudio-Unified/Development/1.0/Output/NewProjectTest-A51A9D7C52D2094F/compilation/NewProjectTest</VueProjectPath>
+  <SimulationProjectPath>C:\Users\User\Documents\FStudio-Unified\Development\1.0\Output\NewProjectTest-A51A9D7C52D2094F\simulation\NewProjectTest</SimulationProjectPath>
+  <FSSolutionTreeNode>
+    <Key>b2c540e5-9b38-484f-a2b8-1eccd7272204</Key>
+    <Title>NewProjectTest</Title>
+    <Type>Solution</Type>
+    <Children>
+      <FSSolutionTreeNodeEntity>
+        <Key>093a4015-bd08-4309-ad79-6e4609d4a716</Key>
+        <Title>Application</Title>
+        <Type>Application</Type>
+        <Children>
+          <FSSolutionTreeNodeEntity>
+            <Key>c2d0b7f0-e146-43d8-adea-f4fe94f4d7b2</Key>
+            <Title>Data</Title>
+            <Type>Data</Type>
+            <Children>
+              <FSSolutionTreeNodeEntity>
+                <Key>534aeca6-285f-4e5b-9325-18776d0aa146</Key>
+                <Title>Variables</Title>
+                <Type>DataVariables</Type>
+                <Children />
+              </FSSolutionTreeNodeEntity>
+              <FSSolutionTreeNodeEntity>
+                <Key>01c43af2-8549-423f-8fed-bc76e1e2f719</Key>
+                <Title>Events</Title>
+                <Type>DataEvents</Type>
+                <Children />
+              </FSSolutionTreeNodeEntity>
+              <FSSolutionTreeNodeEntity>
+                <Key>55884326-eaec-4006-9d83-481548e7fcf1</Key>
+                <Title>Methods</Title>
+                <Type>DataMethods</Type>
+                <Children />
+              </FSSolutionTreeNodeEntity>
+            </Children>
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>e930698f-d00f-436f-8893-3ff9a2072049</Key>
+            <Title>View</Title>
+            <Type>View</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>e2e0a186-70a9-40b1-84d9-309088b24de2</Key>
+            <Title>Data Set</Title>
+            <Type>DbStorage</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>a2120597-095e-40c5-90c4-568bc62b871e</Key>
+            <Title>Recipe Management</Title>
+            <Type>RecipeManagement</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>8ad51a69-20a7-417c-8a62-997e08413941</Key>
+            <Title>Chart Designer</Title>
+            <Type>ChartDesigner</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>8e06ee6a-6028-49f6-854e-ff7acbac0e01</Key>
+            <Title>Application Management</Title>
+            <Type>ApplicationManagement</Type>
+            <Children>
+              <FSSolutionTreeNodeEntity>
+                <Key>885824b7-e930-48f3-9a4d-1045b0ff0ab1</Key>
+                <Title>Application Variable</Title>
+                <Type>ApplicationVariable</Type>
+                <Children />
+              </FSSolutionTreeNodeEntity>
+            </Children>
+          </FSSolutionTreeNodeEntity>
+        </Children>
+      </FSSolutionTreeNodeEntity>
+      <FSSolutionTreeNodeEntity>
+        <Key>462304e5-b7a1-43a4-806f-3447335e2596</Key>
+        <Title>Data Model</Title>
+        <Type>CustomTypes</Type>
+        <Children />
+      </FSSolutionTreeNodeEntity>
+      <FSSolutionTreeNodeEntity>
+        <Key>947aa7b2-dc47-4f6e-9de8-7dfead88f95d</Key>
+        <Title>Service</Title>
+        <Type>ServiceRoot</Type>
+        <Children />
+      </FSSolutionTreeNodeEntity>
+      <FSSolutionTreeNodeEntity>
+        <Key>ae9ffeaa-1dab-46c1-a47a-f6c2cf8d411d</Key>
+        <Title>Deployment</Title>
+        <Type>HardwareRoot</Type>
+        <Children>
+          <FSSolutionTreeNodeEntity>
+            <Key>48c74dbc-e815-47ac-9fab-9a2998e05c7f</Key>
+            <Title>FlexSCADA</Title>
+            <Type>Hardware</Type>
+            <NodeAttach>{"hardwareType":"PC"}</NodeAttach>
+            <Children>
+              <FSSolutionTreeNodeEntity>
+                <Key>2376fddd-e1d6-479f-b05d-5547a29d585c</Key>
+                <Title>Connection</Title>
+                <Type>Connection</Type>
+                <Children>
+                  <FSSolutionTreeNodeEntity>
+                    <Key>ddc85915-ee8d-44a4-a569-f415935ae70f</Key>
+                    <Title>Channel(OPC_UA_Client)</Title>
+                    <Type>Channel</Type>
+                    <Children />
+                  </FSSolutionTreeNodeEntity>
+                  <FSSolutionTreeNodeEntity>
+                    <Key>bb063cdd-f097-4ade-b92b-e6e8c6f31e01</Key>
+                    <Title>Modbus(Modbus_TCP)</Title>
+                    <Type>Channel</Type>
+                    <Children />
+                  </FSSolutionTreeNodeEntity>
+                </Children>
+              </FSSolutionTreeNodeEntity>
+              <FSSolutionTreeNodeEntity>
+                <Key>d8c2632a-48ef-4361-9adc-a2341f123d04</Key>
+                <Title>Peripheral</Title>
+                <Type>Peripheral</Type>
+                <Children />
+              </FSSolutionTreeNodeEntity>
+            </Children>
+          </FSSolutionTreeNodeEntity>
+        </Children>
+      </FSSolutionTreeNodeEntity>
+      <FSSolutionTreeNodeEntity>
+        <Key>039805e0-9b37-4f9e-9789-1bc4c7a4f749</Key>
+        <Title>Library</Title>
+        <Type>ProjectLibrary</Type>
+        <Children>
+          <FSSolutionTreeNodeEntity>
+            <Key>c123e362-7484-4905-b355-d7a15308239a</Key>
+            <Title>Graphics</Title>
+            <Type>Graphics</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>29011a7b-515b-412f-9241-29c4c6ef1d43</Key>
+            <Title>Text Library</Title>
+            <Type>TextLibrary</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>3ad9d327-f768-40ea-80ec-390de3480380</Key>
+            <Title>Styles</Title>
+            <Type>Styles</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>a6fed593-21c9-4cd4-aa04-d7cb07bae2ca</Key>
+            <Title>Font Library</Title>
+            <Type>FontLibrary</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>429b7d95-f556-439c-a02b-1d648322d938</Key>
+            <Title>Customer Function</Title>
+            <Type>CustomerFunction</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>ab6f1244-40d5-4120-8fd7-80c1207909ca</Key>
+            <Title>System Function</Title>
+            <Type>SystemFunction</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>0356a875-e4da-4574-907c-9337398b6ebf</Key>
+            <Title>Remote System</Title>
+            <Type>RemoteAPIRoot</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>95defaef-8845-4c01-943d-597a4580b19c</Key>
+            <Title>Page Template</Title>
+            <Type>PageTemplate</Type>
+            <Children />
+          </FSSolutionTreeNodeEntity>
+          <FSSolutionTreeNodeEntity>
+            <Key>9d25fb45-cb87-48de-bc5a-afbd9b9fd663</Key>
+            <Title>Protocol Template</Title>
+            <Type>ProtocolTemplate</Type>
+            <Children>
+              <FSSolutionTreeNodeEntity>
+                <Key>487b055b-79ba-45c1-8548-fc3c860bf2b3</Key>
+                <Title>MQTT</Title>
+                <Type>MQTTTemplate</Type>
+                <Children>
+                  <FSSolutionTreeNodeEntity>
+                    <Key>77777777-0000-0000-0000-000000000001</Key>
+                    <Title>Flexem_MQTT</Title>
+                    <Type>MQTT</Type>
+                    <NodeAttach>{"isSystem":true}</NodeAttach>
+                    <Children />
+                  </FSSolutionTreeNodeEntity>
+                  <FSSolutionTreeNodeEntity>
+                    <Key>77777777-0000-0000-0000-000000000002</Key>
+                    <Title>CATL_MQTT</Title>
+                    <Type>MQTT</Type>
+                    <NodeAttach>{"isSystem":true}</NodeAttach>
+                    <Children />
+                  </FSSolutionTreeNodeEntity>
+                </Children>
+              </FSSolutionTreeNodeEntity>
+            </Children>
+          </FSSolutionTreeNodeEntity>
+        </Children>
+      </FSSolutionTreeNodeEntity>
+      <FSSolutionTreeNodeEntity>
+        <Key>73b08af8-c509-43d7-9ecb-b9fc202b7620</Key>
+        <Title>User Administration</Title>
+        <Type>UserAdministration</Type>
+        <Children />
+      </FSSolutionTreeNodeEntity>
+    </Children>
+  </FSSolutionTreeNode>
+  <Applications>
+    <ApplicationEntity>
+      <Key>093a4015-bd08-4309-ad79-6e4609d4a716</Key>
+      <Name>Application</Name>
+      <RefTemplateKey>00000000-0000-0000-0000-000000000000</RefTemplateKey>
+      <HardwareIndex>0</HardwareIndex>
+      <ApplicationModules>
+        <ApplicationModuleEntity>
+          <Key>c2d0b7f0-e146-43d8-adea-f4fe94f4d7b2</Key>
+          <Name>Data</Name>
+          <ScreenSizeId>0</ScreenSizeId>
+          <ModuleType>Data</ModuleType>
+        </ApplicationModuleEntity>
+        <ApplicationModuleEntity>
+          <Key>e930698f-d00f-436f-8893-3ff9a2072049</Key>
+          <Name>View</Name>
+          <ScreenSizeId>0</ScreenSizeId>
+          <ModuleType>View</ModuleType>
+        </ApplicationModuleEntity>
+        <ApplicationModuleEntity>
+          <Key>8ad51a69-20a7-417c-8a62-997e08413941</Key>
+          <Name>Chart Designer</Name>
+          <ScreenSizeId>0</ScreenSizeId>
+          <ModuleType>ChartDesigner</ModuleType>
+        </ApplicationModuleEntity>
+        <ApplicationModuleEntity>
+          <Key>462304e5-b7a1-43a4-806f-3447335e2596</Key>
+          <Name>CustomTypes</Name>
+          <ScreenSizeId>0</ScreenSizeId>
+          <ModuleType>CustomTypes</ModuleType>
+        </ApplicationModuleEntity>
+      </ApplicationModules>
+    </ApplicationEntity>
+  </Applications>
+  <BuildeNumber>1</BuildeNumber>
+  <PackageLocation>C:\Users\User\Documents\FStudio-Unified\Projects</PackageLocation>
+  <SolutionType>HMI</SolutionType>
+  <AppVersion>1.1.507</AppVersion>
+  <HMIVersion>1.1.157</HMIVersion>
+  <EditionCode />
+</SolutionEntity>
